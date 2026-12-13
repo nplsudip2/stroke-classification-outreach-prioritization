@@ -3,6 +3,8 @@
 **Author:** Sudip Nepal\
 **Focus:** Data Science \| Predictive Modeling \| Healthcare Analytics
 
+**Data** https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset?
+
 ## Project Overview
 
 This project evaluates whether machine-learning models can improve the
