@@ -1,0 +1,2 @@
+numpy pandas matplotlib seaborn scikit-learn xgboost shap jupyter
+ipykernel
