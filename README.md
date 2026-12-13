@@ -51,12 +51,11 @@ which model ranks patients with recorded stroke status most effectively?
 
 ### Held-out test-set performance
 
-  Model                            Average Precision      ROC-AUC   Brier Score
-  ------------------------------ ------------------- ------------ -------------
-  XGBoost                                 **0.2581**   **0.8438**        0.0418
-  Full Logistic Regression                    0.2569       0.8417    **0.0411**
-  Random Forest                               0.2176       0.8366        0.0424
-  Age-only Logistic Regression                0.1969       0.8342        0.0416
+Model	Average Precision	ROC-AUC	Brier Score
+XGBoost	0.2581	0.8438	0.0418
+Full Logistic Regression	0.2569	0.8417	0.0411
+Random Forest	0.2176	0.8366	0.0424
+Age-only Logistic Regression	0.1969	0.8342	0.0416
 
 ### Outreach capacity results
 
