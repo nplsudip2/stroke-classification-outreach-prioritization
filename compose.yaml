@@ -1,0 +1,6 @@
+services:
+  stroke-api:
+    build: .
+    image: stroke-api
+    ports:
+      - "8000:8000"

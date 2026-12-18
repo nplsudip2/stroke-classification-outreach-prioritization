@@ -1,0 +1,11 @@
+-r requirements.txt
+
+# Notebook and visualization
+jupyterlab
+ipykernel
+matplotlib
+seaborn
+shap
+
+# Testing
+pytest
